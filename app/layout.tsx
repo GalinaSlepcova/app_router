@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import type { ReactNode } from 'react';
 import Link from 'next/link';
+import NavBar from './components/NavBar';
 
 export const instant = false
 
@@ -40,6 +41,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="ru">
       <body>
+        <NavBar />
          <nav style={{ padding: '16px', borderBottom: '1px solid #ccc' }}>
              <Link href="/" style={{ marginRight: '16px' }}>Главная</Link>
              <Link href="/about" style={{ marginRight: '16px' }}>О нас</Link>
